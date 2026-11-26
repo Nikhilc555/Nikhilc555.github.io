@@ -12,6 +12,7 @@ This repository hosts the online HTML resume and portfolio of **Nikhil C**.
 - **Ozone Cinemas** — Enterprise Cinema Booking & Content Management System (`.NET 8`, `Clean/Onion Architecture`, `Redis`, `AWS S3/CloudFront`, `Vista & Veezi APIs`, `MyFatoorah`)
 - **VOXRepl** — Automated SQL Server Transactional Replication & BI Data Warehouse Sync Tool (`.NET 8`, `C#`, `WinForms`, `SQL Replication`, `UNC Snapshot Interceptor`, `AES Cryptography`)
 - **Tek-HRMS** — Unsettled Attendance & Retroactive Payroll Reconciliation Engine (`.NET 8`, `EF Core`, `Statutory Compliance §7(3)`, `Multi-Month Recovery Ledgers`)
+- **Voye Homes** — Enterprise Vacation Rental & Channel Management Platform (`ASP.NET Core`, `Angular/TypeScript`, `MySQL`, `Djubo Channel Manager API`, `Zoho CRM v9 Sync Worker`, `Razorpay`)
 
 ## Files Included
 - `index.html` — Responsive, print-ready HTML5/CSS3 resume with Light/Dark mode toggle and one-click PDF export.
