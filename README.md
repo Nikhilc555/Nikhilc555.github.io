@@ -6,6 +6,7 @@ This repository hosts the online HTML resume and portfolio of **Nikhil C**.
 🔗 **https://nikhilc555.github.io/**
 
 ## Featured Enterprise Projects
+- **TekPay** — Enterprise Payment Integration & Remote POS Fleet Management Platform (`.NET 8 Clean Architecture`, `SignalR`, `MediatR CQRS`, `SentinelAgent`, `AWS S3/CloudFront`, `Multi-Bank EFT/POS Serial Interop`)
 - **EPay** — Enterprise FinTech, Digital Voucher & Payment Distribution Platform (`.NET 6`, `Hangfire`, `SQL Server Replicas`, `k6`, `AWS EC2/RDS`, `STC & DingConnect`)
 - **Rakaza** — Enterprise B2B Retail, Distribution & POS Ecosystem (`.NET 6`, `Dapper`, `WebSockets`, `Saudi ZATCA Phase 2 E-Invoicing`, `GenAI Multi-LLM Reporting`)
 - **Ozone Cinemas** — Enterprise Cinema Booking & Content Management System (`.NET 8`, `Clean/Onion Architecture`, `Redis`, `AWS S3/CloudFront`, `Vista & Veezi APIs`, `MyFatoorah`)

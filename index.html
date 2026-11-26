@@ -654,7 +654,8 @@
               </div>
               <div class="job-company">Tekosol IT Solutions Pvt. Ltd.</div>
               <ul class="job-bullets">
-                <li><strong>Enterprise Architecture &amp; High-Throughput APIs:</strong> Architected and developed mission-critical platforms in <strong>.NET 8 and .NET 6 (ASP.NET Core Web API, MVC, Razor Pages)</strong> and <strong>Angular</strong> utilizing Clean/Onion Architecture, CQRS, <strong>Dapper</strong>, and <strong>Entity Framework Core</strong>.</li>
+                <li><strong>Enterprise Architecture &amp; High-Throughput APIs:</strong> Architected and developed mission-critical platforms in <strong>.NET 8 and .NET 6 (ASP.NET Core Web API, MVC, Razor Pages)</strong> and <strong>Angular</strong> utilizing Clean/Onion Architecture, <strong>MediatR (CQRS)</strong>, <strong>Dapper</strong>, and <strong>Entity Framework Core</strong>.</li>
+                <li><strong>Payment Terminal Orchestration &amp; Remote POS Fleet Management (TekPay):</strong> Engineered <strong>SentinelAgent</strong> and an <strong>ASP.NET Core SignalR</strong> bidirectional telemetry hub for real-time heartbeat tracking and remote software deployment via <strong>AWS S3 / CloudFront</strong> across distributed edge POS/ECR terminals; integrated multi-bank EFT/POS hardware protocols (<strong>PAX, Bank Muscat, QNB, Mashreq, Geidea/Mada, EazyPay</strong>) over serial/COM ports with RRN normalization and <strong>.NET Reactor</strong> hardware-locked licensing.</li>
                 <li><strong>FinTech, E-Wallet &amp; Telecom Distribution (EPay &amp; Rakaza):</strong> Built multi-tenant digital wallet engines (<code>Epay.Wallet</code>) with idempotency safeguards, <strong>Hangfire</strong> asynchronous voucher allocation queues, <strong>Saudi ZATCA Phase 2 E-Invoicing</strong> (ECDSA SHA-256 cryptographic signing), and international telecom integrations (<strong>STC Direct &amp; DingConnect</strong>).</li>
                 <li><strong>Real-Time Infrastructure &amp; AI Analytics:</strong> Engineered a custom low-overhead <strong>WebSocket</strong> middleware for real-time Android POS synchronization and built a multi-provider <strong>GenAI Reporting Engine</strong> (Gemini, OpenAI, Groq, Ollama) converting natural-language queries into SQL analytics and Excel exports.</li>
                 <li><strong>High-Traffic Cinema CMS &amp; Distributed Caching (Ozone Cinemas):</strong> Integrated <strong>Vista &amp; Veezi Cinema APIs</strong> and <strong>MyFatoorah</strong> payment webhooks with <strong>Redis</strong> distributed caching, background sync worker services, and <strong>AWS S3 / CloudFront CDN</strong> acceleration.</li>
@@ -723,7 +724,34 @@
           </h2>
 
           <div class="projects-grid">
-            <!-- 1. EPay -->
+            <!-- 1. TekPay -->
+            <div class="project-card">
+              <div class="project-top">
+                <span class="project-name">TekPay — Enterprise Payment Integration &amp; Remote POS Fleet Management Platform</span>
+                <span class="project-company-tag">Tekosol IT Solutions</span>
+              </div>
+              <p class="project-desc">
+                Enterprise payment orchestration and remote edge POS/ECR fleet management platform built on .NET 8 Clean Architecture, MediatR (CQRS), SignalR, and Dapper.
+              </p>
+              <ul class="project-bullets">
+                <li>Architected <strong>SentinelAgent</strong> and an <strong>ASP.NET Core SignalR</strong> hub for real-time bidirectional telemetry, heartbeat tracking, and remote firmware/software deployment from <strong>AWS S3 &amp; CloudFront</strong> across distributed POS terminals.</li>
+                <li>Integrated multi-bank EFT/POS payment terminal protocols (<strong>PAX, Bank Muscat, QNB, Mashreq, Geidea/Mada, EazyPay</strong>) over native serial/COM ports with Retrieval Reference Number (RRN) normalization, GCC multi-currency handling, and ECR/POS hardware simulators.</li>
+                <li>Built the <strong>TekPay Admin Portal</strong> with live deployment progress controls, distributed batch diagnostic log collection, correlation ID request tracing, custom API Key authentication, and <strong>Eziriz .NET Reactor</strong> hardware-locked licensing.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">.NET 8</span>
+                <span class="tech-tag">Clean Architecture</span>
+                <span class="tech-tag">SignalR</span>
+                <span class="tech-tag">MediatR (CQRS)</span>
+                <span class="tech-tag">Dapper &amp; SQL Server</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">AWS S3 &amp; CloudFront</span>
+                <span class="tech-tag">PAX / EMV / Serial COM POS</span>
+                <span class="tech-tag">Azure AD &amp; .NET Reactor</span>
+              </div>
+            </div>
+
+            <!-- 2. EPay -->
             <div class="project-card">
               <div class="project-top">
                 <span class="project-name">EPay — Enterprise FinTech, Digital Voucher &amp; Payment Distribution Platform</span>
@@ -895,11 +923,12 @@
               <span class="skill-pill">.NET 8 / .NET 6</span>
               <span class="skill-pill">ASP.NET Core Web API</span>
               <span class="skill-pill">ASP.NET Core MVC</span>
+              <span class="skill-pill">SignalR &amp; WebSockets</span>
+              <span class="skill-pill">MediatR (CQRS)</span>
               <span class="skill-pill">Dapper ORM</span>
               <span class="skill-pill">Entity Framework Core</span>
               <span class="skill-pill">Hangfire</span>
               <span class="skill-pill">Worker Services</span>
-              <span class="skill-pill">WebSockets</span>
             </div>
           </div>
 
@@ -942,6 +971,8 @@
           <div class="skill-group">
             <div class="skill-group-title">Domain, AI &amp; Integrations</div>
             <div class="skill-pills">
+              <span class="skill-pill">EFT/POS (PAX, Geidea/Mada, QNB)</span>
+              <span class="skill-pill">Serial/COM Hardware Interop</span>
               <span class="skill-pill">ZATCA Phase 2 E-Invoicing</span>
               <span class="skill-pill">GenAI (Gemini, OpenAI, Groq)</span>
               <span class="skill-pill">STC &amp; DingConnect</span>
