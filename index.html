@@ -658,6 +658,7 @@
                 <li><strong>FinTech, E-Wallet &amp; Telecom Distribution (EPay &amp; Rakaza):</strong> Built multi-tenant digital wallet engines (<code>Epay.Wallet</code>) with idempotency safeguards, <strong>Hangfire</strong> asynchronous voucher allocation queues, <strong>Saudi ZATCA Phase 2 E-Invoicing</strong> (ECDSA SHA-256 cryptographic signing), and international telecom integrations (<strong>STC Direct &amp; DingConnect</strong>).</li>
                 <li><strong>Real-Time Infrastructure &amp; AI Analytics:</strong> Engineered a custom low-overhead <strong>WebSocket</strong> middleware for real-time Android POS synchronization and built a multi-provider <strong>GenAI Reporting Engine</strong> (Gemini, OpenAI, Groq, Ollama) converting natural-language queries into SQL analytics and Excel exports.</li>
                 <li><strong>High-Traffic Cinema CMS &amp; Distributed Caching (Ozone Cinemas):</strong> Integrated <strong>Vista &amp; Veezi Cinema APIs</strong> and <strong>MyFatoorah</strong> payment webhooks with <strong>Redis</strong> distributed caching, background sync worker services, and <strong>AWS S3 / CloudFront CDN</strong> acceleration.</li>
+                <li><strong>Automated Database Replication &amp; BI ETL (VOXRepl):</strong> Architected an enterprise SQL Server Transactional Replication orchestration utility in <strong>C# (.NET 8 / WinForms)</strong> synchronizing distributed venue POS databases (Vista Cinema ERP) to centralized <strong>VOXBI</strong> data warehouses, featuring automated Log Reader recovery (<code>sp_replcmds</code>, <code>sp_replflush</code>), subscription reinitialization, UNC snapshot schema (<code>.sch</code>) interception for multi-tenant site partitioning (<code>LocID</code>), and <strong>AES-encrypted</strong> credential profiles.</li>
                 <li><strong>HRMS Payroll Reconciliation Engine (Tek-HRMS):</strong> Architected a bi-directional Unsettled Attendance &amp; Retroactive Payroll Reconciliation Engine enforcing statutory compliance (<strong>§7(3) Payment of Wages Act</strong>), reducing employee pay disputes by 95% and automating 100% of cross-cycle salary adjustments.</li>
                 <li><strong>Performance, Security &amp; Cloud DevOps:</strong> Implemented SQL Server Read/Write replica splitting, executed <strong>k6 stress/load tests</strong>, led VAPT security remediations (JWT refresh token rotation, OAuth 2.0, RBAC), and managed deployments across <strong>AWS (EC2, RDS, S3, CloudFront, VPC)</strong>.</li>
               </ul>
@@ -801,7 +802,32 @@
               </div>
             </div>
 
-            <!-- 4. Tek-HRMS -->
+            <!-- 4. VOXRepl -->
+            <div class="project-card">
+              <div class="project-top">
+                <span class="project-name">VOXRepl — Automated SQL Server Replication &amp; BI Data Warehouse Sync Tool</span>
+                <span class="project-company-tag">Tekosol IT Solutions</span>
+              </div>
+              <p class="project-desc">
+                Enterprise database replication orchestration utility in C# (.NET 8) automating and monitoring SQL Server Transactional Replication from 50+ distributed cinema venue POS servers (Vista ERP) to centralized VOXBI data warehouses.
+              </p>
+              <ul class="project-bullets">
+                <li>Automated multi-step disaster recovery and resynchronization workflows: push subscription lifecycle control, Log Reader Agent recovery (<code>sp_replcmds</code>, <code>sp_replflush</code>), subscription reinitialization (<code>sp_reinitsubscription</code>), and rolling-window pre-sync subscriber data purges.</li>
+                <li>Engineered a custom <strong>UNC snapshot schema interceptor</strong> that parses generated <code>.sch</code> files and dynamically injects multi-tenant location partitioning (<code>LocID</code>) and custom sync views prior to distribution.</li>
+                <li>Built asynchronous real-time health diagnostics querying <code>MSdistribution_agents</code> and <code>MSdistribution_history</code>, secured connection profiles with <strong>AES cryptography</strong> (<code>CryptoStream</code>), and packaged as a Dotfuscator-hardened single-file executable.</li>
+              </ul>
+              <div class="tech-tags">
+                <span class="tech-tag">C# / .NET 8</span>
+                <span class="tech-tag">WinForms</span>
+                <span class="tech-tag">SQL Server Transactional Replication</span>
+                <span class="tech-tag">Log Reader &amp; Snapshot Agents</span>
+                <span class="tech-tag">BI / Data Warehousing ETL</span>
+                <span class="tech-tag">ADO.NET &amp; T-SQL</span>
+                <span class="tech-tag">AES Cryptography</span>
+              </div>
+            </div>
+
+            <!-- 5. Tek-HRMS -->
             <div class="project-card">
               <div class="project-top">
                 <span class="project-name">Tek-HRMS — Unsettled Attendance &amp; Retroactive Payroll Reconciliation Engine</span>
@@ -901,9 +927,11 @@
           </div>
 
           <div class="skill-group">
-            <div class="skill-group-title">Databases &amp; Caching</div>
+            <div class="skill-group-title">Databases, Replication &amp; Caching</div>
             <div class="skill-pills">
               <span class="skill-pill">MS SQL Server (2012–2019)</span>
+              <span class="skill-pill">SQL Transactional Replication</span>
+              <span class="skill-pill">BI Data Warehousing / ETL</span>
               <span class="skill-pill">Redis (StackExchange)</span>
               <span class="skill-pill">MySQL</span>
               <span class="skill-pill">Amazon RDS</span>

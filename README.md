@@ -9,6 +9,7 @@ This repository hosts the online HTML resume and portfolio of **Nikhil C**.
 - **EPay** — Enterprise FinTech, Digital Voucher & Payment Distribution Platform (`.NET 6`, `Hangfire`, `SQL Server Replicas`, `k6`, `AWS EC2/RDS`, `STC & DingConnect`)
 - **Rakaza** — Enterprise B2B Retail, Distribution & POS Ecosystem (`.NET 6`, `Dapper`, `WebSockets`, `Saudi ZATCA Phase 2 E-Invoicing`, `GenAI Multi-LLM Reporting`)
 - **Ozone Cinemas** — Enterprise Cinema Booking & Content Management System (`.NET 8`, `Clean/Onion Architecture`, `Redis`, `AWS S3/CloudFront`, `Vista & Veezi APIs`, `MyFatoorah`)
+- **VOXRepl** — Automated SQL Server Transactional Replication & BI Data Warehouse Sync Tool (`.NET 8`, `C#`, `WinForms`, `SQL Replication`, `UNC Snapshot Interceptor`, `AES Cryptography`)
 - **Tek-HRMS** — Unsettled Attendance & Retroactive Payroll Reconciliation Engine (`.NET 8`, `EF Core`, `Statutory Compliance §7(3)`, `Multi-Month Recovery Ledgers`)
 
 ## Files Included
