@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nikhil C - Senior .NET Full-Stack Developer Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      color: #111827;
+      background: #ffffff;
+      font-size: 9.4pt;
+      line-height: 1.42;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 8pt;
+      margin-bottom: 9pt;
+    }
+
+    .header-left h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .header-left .role {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #1d4ed8;
+      margin-top: 2pt;
+      margin-bottom: 5pt;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4pt 12pt;
+      font-size: 8.5pt;
+      color: #334155;
+    }
+
+    .contact-bar a {
+      color: #1e3a8a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-bar span.sep {
+      color: #94a3b8;
+    }
+
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid #1e3a8a;
+      flex-shrink: 0;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 9pt;
+    }
+
+    .section-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #1e3a8a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2pt;
+      margin-bottom: 5pt;
+    }
+
+    .summary {
+      font-size: 9pt;
+      color: #1f2937;
+      text-align: justify;
+    }
+
+    /* Technical Skills Table */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      row-gap: 3pt;
+      column-gap: 8pt;
+      font-size: 8.7pt;
+    }
+
+    .skill-cat {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .skill-list {
+      color: #334155;
+    }
+
+    /* Experience Items */
+    .exp-item {
+      margin-bottom: 7.5pt;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .exp-role {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .exp-company {
+      font-weight: 600;
+      color: #1d4ed8;
+    }
+
+    .exp-date {
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    ul.bullets {
+      list-style: none;
+      margin-top: 2.5pt;
+    }
+
+    ul.bullets li {
+      position: relative;
+      padding-left: 9pt;
+      margin-bottom: 2pt;
+      font-size: 8.75pt;
+      color: #1f2937;
+    }
+
+    ul.bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #1d4ed8;
+      font-weight: bold;
+    }
+
+    /* Projects */
+    .proj-item {
+      margin-bottom: 6.5pt;
+      break-inside: avoid;
+    }
+
+    .proj-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .proj-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .proj-title {
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .proj-stack {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #1d4ed8;
+    }
+
+    /* Two-column footer for Education & Certifications */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14pt;
+      break-inside: avoid;
+    }
+
+    .edu-entry {
+      margin-bottom: 4pt;
+      font-size: 8.7pt;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .edu-meta {
+      color: #475569;
+      font-size: 8.3pt;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <h1>NIKHIL C</h1>
+        <div class="role">Senior .NET Full-Stack Developer | FinTech, Enterprise ERP, POS &amp; Cloud Architecture</div>
+        <div class="contact-bar">
+          <span><strong>Email:</strong> <a href="mailto:nikhilc555@gmail.com">nikhilc555@gmail.com</a></span>
+          <span class="sep">|</span>
+          <span><strong>Phone:</strong> +91 8089003898</span>
+          <span class="sep">|</span>
+          <span><strong>Portfolio:</strong> <a href="https://nikhilc555.github.io/">nikhilc555.github.io</a></span>
+          <span class="sep">|</span>
+          <span><strong>GitHub:</strong> <a href="https://github.com/Nikhilc555">github.com/Nikhilc555</a></span>
+          <span class="sep">|</span>
+          <span><strong>Location:</strong> Thrissur, Kerala, India</span>
+        </div>
+      </div>
+      <img src="profile.jpg" alt="Nikhil C" class="avatar" />
+    </header>
+
+    <!-- Summary -->
+    <section class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary">
+        Results-driven <strong>Senior .NET Full-Stack Developer</strong> with <strong>10+ years</strong> of experience architecting, developing, and scaling high-concurrency FinTech payment platforms, remote POS device fleet ecosystems, cinema booking engines, hospitality channel managers, and statutory HRMS/ERP suites. Deep expertise in <strong>.NET 8 / .NET 6 (ASP.NET Core Web API, MVC, Razor Pages)</strong>, <strong>Clean / Onion Architecture</strong>, <strong>MediatR (CQRS)</strong>, <strong>Dapper &amp; Entity Framework Core</strong>, <strong>Angular</strong>, <strong>MS SQL Server (Transactional Replication &amp; Read/Write Replicas)</strong>, <strong>Redis</strong>, <strong>SignalR &amp; WebSockets</strong>, <strong>Hangfire</strong>, and <strong>AWS (EC2, RDS, S3, CloudFront)</strong>. Proven track record delivering regulatory compliance (Saudi ZATCA Phase 2 E-Invoicing, Indian Labor Law §7(3)), multi-bank EFT/POS hardware integrations, and GenAI-powered analytics.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-cat">Backend &amp; Frameworks:</div>
+        <div class="skill-list">C#, .NET 8, .NET 6, ASP.NET Core Web API, ASP.NET Core MVC, SignalR, Raw WebSockets, MediatR (CQRS), Dapper, Entity Framework Core, Hangfire, .NET Worker / Windows Services, WinForms, ADO.NET</div>
+        <div class="skill-cat">Architecture &amp; Patterns:</div>
+        <div class="skill-list">Clean / Onion Architecture, CQRS, Microservices, Idempotent State Machines, Read/Write DB Splitting, Multi-Tenant SaaS</div>
+        <div class="skill-cat">Frontend Technologies:</div>
+        <div class="skill-list">Angular, TypeScript, Razor Pages &amp; Views, JavaScript (ES6+), jQuery, AJAX, Bootstrap 5, Grid.js, HTML5, CSS3</div>
+        <div class="skill-cat">Databases &amp; Caching:</div>
+        <div class="skill-list">MS SQL Server (2012–2019), SQL Transactional Replication, BI Data Warehousing / ETL, Redis (StackExchange.Redis), MySQL, Amazon RDS, T-SQL, Stored Procedures, Query Tuning</div>
+        <div class="skill-cat">Domain, AI &amp; Gateways:</div>
+        <div class="skill-list">EFT/POS Hardware (PAX, Geidea/Mada, QNB, Bank Muscat, Mashreq, EazyPay, Serial/COM), Saudi ZATCA Phase 2 E-Invoicing (ECDSA), GenAI Multi-LLM (Gemini, OpenAI, Groq, Ollama), STC &amp; DingConnect, Vista &amp; Veezi Cinema API, Djubo &amp; Zoho CRM v9 API, MyFatoorah, Razorpay, RouteMobile SMS/WhatsApp, Tally ERP API</div>
+        <div class="skill-cat">Cloud, Security &amp; Tools:</div>
+        <div class="skill-list">AWS (EC2, RDS, S3, CloudFront, VPC), k6 Load Testing, JWT &amp; Refresh Token Rotation, OAuth 2.0, Azure AD, VAPT &amp; RBAC, AES Cryptography, Eziriz .NET Reactor, Serilog, SocketsHttpHandler, IIS, Git &amp; GitHub, Visual Studio 2022</div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="section">
+      <h2 class="section-title">Professional Experience</h2>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div><span class="exp-role">Senior Software Developer</span> — <span class="exp-company">Tekosol IT Solutions Pvt. Ltd.</span></div>
+          <span class="exp-date">June 2023 – Present</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Enterprise Architecture &amp; High-Throughput APIs:</strong> Architected and scaled mission-critical applications in <strong>.NET 8 and .NET 6 (ASP.NET Core Web API, MVC, Razor Pages)</strong> and <strong>Angular</strong> using Clean/Onion Architecture, <strong>MediatR (CQRS)</strong>, <strong>Dapper</strong>, and <strong>EF Core</strong>.</li>
+          <li><strong>POS Fleet &amp; Payment Terminal Orchestration (TekPay):</strong> Engineered <strong>SentinelAgent</strong> and an <strong>ASP.NET Core SignalR</strong> telemetry hub for real-time heartbeat tracking and remote software deployment via <strong>AWS S3 / CloudFront</strong>; integrated multi-bank EFT/POS terminals (<strong>PAX, Bank Muscat, QNB, Mashreq, Geidea/Mada, EazyPay</strong>) over serial/COM ports with RRN normalization and <strong>.NET Reactor</strong> hardware-locked licensing.</li>
+          <li><strong>FinTech E-Wallet &amp; Retail POS Ecosystem (EPay &amp; Rakaza):</strong> Designed multi-tenant digital wallets (<code>Epay.Wallet</code>) with idempotency keys, <strong>Hangfire</strong> background voucher allocation pipelines, <strong>Saudi ZATCA Phase 2 E-Invoicing</strong> (ECDSA SHA-256 signing), <strong>STC Direct &amp; DingConnect</strong> telecom integrations, custom <strong>WebSocket</strong> POS sync, and a <strong>GenAI Multi-LLM reporting engine</strong> (Gemini, OpenAI, Groq).</li>
+          <li><strong>Cinema Ticketing CMS &amp; Automated BI Replication (Ozone Cinemas &amp; VOXRepl):</strong> Integrated <strong>Vista &amp; Veezi Cinema APIs</strong> and <strong>MyFatoorah</strong> webhooks with <strong>Redis</strong> distributed caching and <strong>AWS S3/CloudFront</strong>; built <strong>VOXRepl (.NET 8)</strong> automating SQL Server Transactional Replication across 50+ venue POS servers to centralized <strong>VOXBI</strong> data warehouses with UNC snapshot (<code>.sch</code>) interception.</li>
+          <li><strong>Hospitality Channel Sync &amp; Statutory HRMS (Voye Homes &amp; Tek-HRMS):</strong> Built a multi-account .NET background worker (<code>DjuboReservation</code>) syncing <strong>Djubo Channel Manager</strong> reservations to <strong>Zoho CRM v9</strong> with <strong>Razorpay</strong> checkout; architected a bi-directional Payroll Reconciliation Engine enforcing <strong>§7(3) Payment of Wages Act</strong> compliance and reducing pay disputes by 95%.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div><span class="exp-role">Senior Software Programmer</span> — <span class="exp-company">Camet IT Solutions LLP</span></div>
+          <span class="exp-date">March 2022 – May 2023</span>
+        </div>
+        <ul class="bullets">
+          <li>Designed and developed full-stack <strong>ASP.NET Core</strong> web applications and Windows desktop ERP software using C#, Visual Studio 2019, and MS SQL Server (SSMS 18).</li>
+          <li>Built enterprise <strong>CRM Web Applications</strong> (Enquiry, Quotation, Order Processing, Stock Management) with responsive jQuery/AJAX interfaces and custom REST APIs for automated financial/inventory synchronization with <strong>Tally ERP</strong>.</li>
+          <li>Developed a complete <strong>Hotel &amp; Restaurant Management</strong> web application with Tally ERP integration and managed production deployments on IIS.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div><span class="exp-role">Software Developer</span> — <span class="exp-company">Pooram Finserve Pvt. Ltd., Thrissur, Kerala</span></div>
+          <span class="exp-date">October 2016 – February 2022</span>
+        </div>
+        <ul class="bullets">
+          <li>Developed and maintained an enterprise NBFC <strong>ERP Web Application</strong> using ASP.NET (.NET Framework 4.5), C#, and SQL Server 2012.</li>
+          <li>Engineered the end-to-end <strong>HRM Module</strong> (Employee Onboarding, Attendance, Leave, Payroll, Biometric Punching WinForms utility, Support Ticketing) and <strong>Accounts &amp; Finance Module</strong> (Trial Balance, Balance Sheet, Vouchers, General Ledgers, Bank/Cash Book) with <strong>Crystal Reports</strong>.</li>
+          <li>Provided level-3 production support and technical specifications for Gold Loan, Bond, Debenture, and Mortgage Loan systems.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div><span class="exp-role">Software Engineer</span> — <span class="exp-company">Parva Technologies Pvt. Ltd., Infopark Smartspace, Cherthala</span></div>
+          <span class="exp-date">April 2014 – June 2015</span>
+        </div>
+        <ul class="bullets">
+          <li>Developed scalable real-time ERP web and Windows applications (ASP.NET, C#, SQL Server) for <strong>Keyes Group of Companies</strong> and <strong>Style Factor Fashion Innovations</strong> covering Finance (Vouchers, Trial Balance, Balance Sheet) and HRM modules.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Key Enterprise Projects -->
+    <section class="section">
+      <h2 class="section-title">Key Enterprise Projects</h2>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">1. TekPay — Enterprise Payment Integration &amp; Remote POS Fleet Management Platform</span>
+          <span class="proj-stack">.NET 8 · Clean Architecture · SignalR · MediatR · Dapper · AWS S3/CloudFront · EFT/POS Serial</span>
+        </div>
+        <ul class="bullets">
+          <li>Built <strong>SentinelAgent</strong> background service and an <strong>ASP.NET Core SignalR</strong> hub for real-time device heartbeats, telemetry, and remote batch firmware deployment from AWS S3/CloudFront with progress tracking and cancellation controls.</li>
+          <li>Integrated multi-bank EFT/POS terminals (PAX, Bank Muscat, QNB, Mashreq, Geidea/Mada, EazyPay) over serial/COM ports with RRN normalization, hardware simulators, correlation ID tracing, remote batch diagnostic log collection, and Eziriz .NET Reactor licensing.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">2. EPay — Enterprise FinTech, Digital Voucher &amp; Payment Distribution Platform</span>
+          <span class="proj-stack">.NET 6 · ASP.NET Core Web API &amp; MVC · Hangfire · SQL Server Replicas · k6 · AWS EC2/RDS</span>
+        </div>
+        <ul class="bullets">
+          <li>Architected high-throughput REST APIs and <strong>Hangfire</strong> background voucher allocation pipelines with resilient order state machines (<code>PENDING</code>, <code>PROCESSING</code>, <code>CONFIRMED</code>, <code>FAILED</code>) and automatic rollback recovery.</li>
+          <li>Designed multi-tenant wallet subsystem (<code>Epay.Wallet</code>) with idempotency keys, integrated <strong>STC Direct &amp; DingConnect</strong> telecom APIs, implemented SQL Server Read/Write splitting (<code>epay_db</code> / <code>epay_rpt_db</code>), and benchmarked concurrency via <strong>k6 load tests</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">3. Rakaza — Enterprise B2B Retail, Distribution &amp; POS Ecosystem</span>
+          <span class="proj-stack">.NET 6 · Dapper · SQL Server · WebSockets · Saudi ZATCA Phase 2 (ECDSA) · GenAI Multi-LLM</span>
+        </div>
+        <ul class="bullets">
+          <li>Implemented <strong>Saudi ZATCA Phase 2 E-Invoicing</strong> compliance (PKCS#8 key parsing, ECDSA SHA-256 hashing, compliant tax QR codes) and Stock Transfer Order (STO) inventory workflows.</li>
+          <li>Engineered a custom raw <strong>WebSocket</strong> engine (<code>WebSocketHandlerMiddleware</code>) for low-overhead Android POS sync and an <strong>AI Reporting Engine</strong> (<code>AiReportService</code>) integrating <strong>Gemini, OpenAI, Groq, and Ollama</strong> for natural-language text-to-SQL analytics.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">4. Ozone Cinemas — Enterprise Cinema Booking &amp; Content Management System</span>
+          <span class="proj-stack">.NET 8 · Clean / Onion Architecture · CQRS · Dapper · Redis · AWS S3/CloudFront · Vista &amp; Veezi API</span>
+        </div>
+        <ul class="bullets">
+          <li>Integrated global cinema ERPs (<strong>Vista &amp; Veezi APIs</strong>) for real-time showtime scheduling, dynamic seat layout mapping, concurrency-safe seat locking, and seat swap/upgrade workflows.</li>
+          <li>Implemented <strong>Redis</strong> distributed caching, standalone background sync worker services (<code>DataSyncWorkerService</code>), <strong>MyFatoorah</strong> payment webhook verification, AWS S3/CloudFront media CDN invalidation, and <strong>RouteMobile SMS/WhatsApp</strong> e-ticket alerts.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">5. VOXRepl — Automated SQL Server Transactional Replication &amp; BI Sync Tool</span>
+          <span class="proj-stack">C# · .NET 8 · WinForms · SQL Server Replication · Log Reader &amp; Snapshot Agents · AES Cryptography</span>
+        </div>
+        <ul class="bullets">
+          <li>Orchestrated automated SQL Server Transactional Replication from 50+ remote cinema POS servers (Vista ERP) to central <strong>VOXBI</strong> warehouses, automating push subscription control, Log Reader recovery (<code>sp_replcmds</code>/<code>sp_replflush</code>), and reinitialization.</li>
+          <li>Devised a custom <strong>UNC snapshot schema interceptor</strong> dynamically modifying <code>.sch</code> files to inject multi-tenant location partitioning (<code>LocID</code>) and custom sync views, with live distribution agent health polling and AES-encrypted credentials.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">6. Tek-HRMS — Unsettled Attendance &amp; Retroactive Payroll Reconciliation Engine</span>
+          <span class="proj-stack">ASP.NET Core 8 · Entity Framework Core · SQL Server · Statutory Compliance §7(3) · ClosedXML</span>
+        </div>
+        <ul class="bullets">
+          <li>Engineered a <strong>Grace Salary Protection Framework</strong> and dynamic daily wage algorithm that reduced employee pay disputes by <strong>95%</strong> and automated 100% of retroactive Month <code>N+1</code> arrear adjustments.</li>
+          <li>Enforced strict <strong>Labor Law Compliance (§7(3) Payment of Wages Act)</strong> with a 50% gross wage deduction ceiling, multi-stage Salary Advance approval workflows (HR &rarr; Manager &rarr; Finance), live leave-bucket deduction, and multi-month recovery installment ledgers.</li>
+        </ul>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-header">
+          <span class="proj-title">7. Voye Homes — Enterprise Vacation Rental &amp; Channel Management Platform</span>
+          <span class="proj-stack">ASP.NET Core Web API · Angular &amp; TypeScript · Worker Services · MySQL · Djubo &amp; Zoho CRM v9 · Razorpay</span>
+        </div>
+        <ul class="bullets">
+          <li>Architected a multi-account .NET Worker Service (<code>DjuboReservation</code>) continuously ingesting, deduplicating (<code>MergeReservationsByFolio</code>), and syncing reservations and folios between <strong>Djubo Channel Manager APIs</strong> and <strong>Zoho CRM v9</strong> with registration-date historical backfill.</li>
+          <li>Built multi-regional booking portals (India &amp; UAE) and Angular admin consoles, integrated <strong>Razorpay</strong> payment verification, mapped 20+ payment modes to CRM accounting ledgers, and tuned HTTP throughput using <code>SocketsHttpHandler</code> pooling and proactive OAuth 2.0 rotation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Bottom Grid: Education & Certifications -->
+    <div class="bottom-grid">
+      <section class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-entry">
+          <div class="edu-degree">Bachelor of Technology (B.Tech — Coursework Completed)</div>
+          <div class="edu-meta">Govt. Engineering College, Sreekrishnapuram · 2009 – 2013 · 68% Aggregate</div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-degree">Higher Secondary (10+2)</div>
+          <div class="edu-meta">S.N.T.H.S. School, Nattika · 2009 · 87.5%</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Certifications, Honors &amp; Languages</h2>
+        <div class="edu-entry">
+          <div class="edu-degree">Diploma in .NET Technology</div>
+          <div class="edu-meta">NIIT, Thrissur (2013 – 2014) · Graduated with Excellent Distinction</div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-degree">10th National IT Aptitude Test (NITAT)</div>
+          <div class="edu-meta">Scored 79% · All India Rank 2,280 / 73,666 (Top 3% Nationwide)</div>
+        </div>
+        <div class="edu-entry">
+          <div class="edu-meta"><strong>Languages:</strong> English, Malayalam, Hindi</div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
